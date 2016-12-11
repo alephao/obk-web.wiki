@@ -1,4 +1,3 @@
-### Event
 ```
 # Attributes
 title: string
