@@ -18,6 +18,24 @@ RESPONSE
 	success: bool
 	error?: string
 ```
+#### User get profile
+```
+ENDPOINT
+POST /api/v1/users/profile
+
+RESPONSE
+	success: bool
+	user?:
+		first_name: string
+		last_name: string
+		email: string
+		contact_number: string
+		gender: string (M, F or O)
+		dob: string (yyyy-MM-dd)
+		wwccn: string	
+		receive_newsletter: bool
+	error?: string
+```
 
 #### User update profile
 ```
@@ -48,7 +66,7 @@ RESPONSE
 	error?: string
 ```
 
-#### Create event
+#### Event new
 ```
 ENDPOINT
 POST /api/v1/events/new
@@ -64,7 +82,7 @@ RESPONSE
 	error?: string
 ```
 
-#### List events
+#### Event list
 ```
 ENDPOINT
 POST /api/v1/events/
