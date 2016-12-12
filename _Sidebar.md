@@ -1,6 +1,6 @@
 * [Home](https://github.com/alaphao/obk-web/wiki)
 * [Models](https://github.com/alaphao/obk-web/wiki/Models)
- * [User](https://github.com/alaphao/obk-web/wiki/User)
+ * [Volunteer](https://github.com/alaphao/obk-web/wiki/Volunteer)
  * [Event](https://github.com/alaphao/obk-web/wiki/Event)
  * [Admin](https://github.com/alaphao/obk-web/wiki/Admin)
 * [APIs](https://github.com/alaphao/obk-web/wiki/APIs)
