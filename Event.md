@@ -6,5 +6,5 @@ start_date: datetime
 end_date: datetime
 
 # Relationships
-users: has and belongs to many
+volunteers: has and belongs to many
 ```
