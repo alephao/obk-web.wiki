@@ -3,12 +3,11 @@
 first_name: string
 last_name: string
 email: string
-password: string
-contact_number: string
-gender: string (M, F or O)
-dob: string (yyyy-MM-dd)
+mobile_number: string
+landline_number: string
+dob: date
 wwccn: string
-receive_newsletter: bool
+sub_newsletter: boolean
 
 # Relationships
 events: has and belongs to many
