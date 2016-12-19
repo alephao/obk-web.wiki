@@ -7,6 +7,7 @@ mobile_number: string
 landline_number: string
 dob: date
 wwccn: string
+gender: string
 sub_newsletter: boolean
 
 # Relationships
