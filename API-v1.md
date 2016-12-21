@@ -1,65 +1,67 @@
-#### User sign up
+#### Volunteer sign up
 ```
 ENDPOINT
-POST /api/v1/users/signup
+POST /api/v1/volunteers/signup
 
 REQUEST
 	first_name: string
 	last_name: string
 	email: string
 	password: string
-	contact_number: string
+	mobile_number: string
+	landline_number: string #not mandatory
 	gender: string (M, F or O)
 	dob: string (yyyy-MM-dd)
-	wwccn: string	
-	receive_newsletter: bool
+	wwccn: string # this is mandatory only if the volunteer age >= 18 years old
+	sub_newsletter: bool
 
 RESPONSE
 	success: bool
 	error?: string
 ```
-#### User get profile
+#### Volunteer get profile
 ```
 ENDPOINT
-POST /api/v1/users/profile
+POST /api/v1/volunteers/profile
 
 RESPONSE
 	success: bool
-	user?:
+	volunteer?:
 		first_name: string
-		last_name: string
-		email: string
-		contact_number: string
-		gender: string (M, F or O)
-		dob: string (yyyy-MM-dd)
-		wwccn: string	
-		receive_newsletter: bool
+	        last_name: string
+	        email: string
+	        password: string
+	        mobile_number: string
+	        landline_number: string
+	        gender: string (M, F or O)
+	        dob: string
+	        wwccn: string
+	        sub_newsletter: bool
+
 	error?: string
 ```
 
-#### User update profile
+#### Volunteer update profile
 ```
 ENDPOINT
-POST /api/v1/users/update
+POST /api/v1/volunteers/update
 
 REQUEST
 	email: string
-	contact_number: string
+	mobile_number: string
+        landline_number: string
 	wwccn: string
-	receive_newsletter: bool
+	sub_newsletter: bool
 
 RESPONSE
 	success: bool
 	error?: string
 ```
 
-#### User join event
+#### Volunteer join event
 ```
 ENDPOINT
-POST /api/v1/users/join_event
-
-REQUEST
-	event_id: string
+POST /api/v1/events/:id/join
 
 RESPONSE
 	success: bool
